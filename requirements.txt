@@ -1,0 +1,7 @@
+paho-mqtt==1.6.1
+firebase-admin==6.4.0
+python-dotenv==1.0.0
+pydantic==2.5.0
+asyncio-mqtt==0.16.1
+flask==3.0.0
+
